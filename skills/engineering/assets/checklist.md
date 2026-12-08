@@ -1,6 +1,6 @@
 # ENGINEERING REVIEW CHECKLIST
 
-> **Version 1.12** | 2026-11-01
+> **Version 1.14** | 2026-11-08
 
 Rubric for `reviewer` dispatches from `engineering`. The sub-brief's Review section, or the dispatch's rubric, states WHICH section applies (code or artefact review / testing review / final sweep); at the final review, the acceptance checklist and its tick format come with it – score every line in the named section(s) with evidence; tier findings P1 (blocks ship) / P2 (should fix) / P3 (nice-to-have).
 
@@ -19,7 +19,7 @@ Rubric for `reviewer` dispatches from `engineering`. The sub-brief's Review sect
 - [ ] **Self-contained where promised** – a standalone artefact carries its CSS/JS embedded and runs without external setup.
 - [ ] **Valid document skeleton** *(HTML artefacts)* – `<!DOCTYPE html>`, `lang` attribute, charset AND viewport meta present; without the viewport meta, mobile scaling is broken.
 - [ ] **Responsive** – renders usably on a phone-width screen (mobile-first layout or working breakpoints), not just desktop.
-- [ ] **Light + dark parity** *(user-facing artefacts)* – dark mode supported on best effort (`prefers-color-scheme`); MANDATORY when the brand context (its `BRAND.md` tokens) specifies parity.
+- [ ] **Light + dark parity** *(user-facing artefacts)* – dark mode supported on best effort (`prefers-color-scheme`); MANDATORY when the brand context (the tokens its `brand` topics state) specifies parity.
 - [ ] **Accessible** – semantic markup, labelled inputs, WCAG-minded contrast on best effort.
 - [ ] **No leftovers** – no debug logging, dead code, TODO stubs or commented-out blocks.
 - [ ] **Maintainable** – a competent stranger could change it: clear naming, sane structure, documentation present and accurate.
@@ -30,7 +30,7 @@ Rubric for `reviewer` dispatches from `engineering`. The sub-brief's Review sect
 - [ ] **Coverage matches the build** – every acceptance criterion has at least one test case; failure paths and named edge cases are covered, not just the happy path. Tests the change made out of date are updated; an update that weakens a check carries the user's approval.
 - [ ] **Evidence is real** – each PASS cites a concrete observation (output, screenshot, log), never an assertion; environment stated.
 - [ ] **Results prove the criteria** – the passing cases actually demonstrate the acceptance criteria, not adjacent behaviour.
-- [ ] **Gaps declared** – anything untested is explicitly listed with a reason; re-run any scriptable checks in the shell to confirm they still pass.
+- [ ] **Gaps declared** – anything untested is explicitly listed with a reason; where the engineering conventions set a risk tier, re-run a scriptable check only where the build changed after its evidence was captured, otherwise read the captured output; with no tier set, re-run any scriptable checks in the shell to confirm they still pass.
 - [ ] **Guards proven, not assumed** – every guard, validator or error path the build introduces was SHOWN to fail on a seeded violation and then restored; both observations are in the evidence file. A guard evidenced only by passing runs is untested. Evidence: quote the tripped + restored observations (or name the guard that has none).
 - [ ] **Verdicts rest on observed output** – no case passes on a runner's claim alone: each PASS is backed by the observation captured at the time, and browser-lane cases ran serially in one session, closed after use. Evidence: quote one captured observation per lane.
 

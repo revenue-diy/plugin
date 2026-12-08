@@ -1,6 +1,6 @@
 # GOOD WRITING PRINCIPLES
 
-> **Version 0.1** | 2026-10-15
+> **Version 0.2** | 2026-11-05
 
 The craft every piece follows, whatever its format. The client's brand rules win wherever they differ from this file.
 
@@ -13,7 +13,7 @@ The craft every piece follows, whatever its format. The client's brand rules win
 - **Their words.** Use the phrases the reader uses about their own problem, not the category's jargon.
 - **Concrete over abstract.** Name the real person, number, tool or moment. An abstraction with no example is cut or given one.
 - **Proof travels with the claim.** A specific claim carries its number or named source in the same line. "Many teams" becomes the count and who counted.
-- **Every word has a job.** Name the job a word, sentence or section does for the reader. Cut what does none; rewrite a line that does its job weakly.
+- **Every word has a job.** Name the job a word, sentence or section does for the reader. Cut what does none; rewrite a line that does its job weakly. A fix tries a cut before it adds words.
 - **Plain and spoken.** Short words, short sentences, varied length. Read it aloud and rewrite what you stumble on.
 - **Active and direct.** A clear subject doing a strong verb. No hedge stacks; one softener at most.
 - **Honest.** No hype, no urgency that is not real, no claim you could not stand behind in front of the reader.
