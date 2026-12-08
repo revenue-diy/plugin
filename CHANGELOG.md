@@ -4,6 +4,52 @@ What changed in each release of the Revenue.DIY plugin.
 
 ---
 
+## [v0.36.0] – 2026-12-08 – baseline sync (v0.36.0)
+
+What changed in baseline v0.36:
+
+### v0.36.0
+
+### Highlights
+
+The plugin now ships only skills that are ready to use: the placeholder skills that only said "coming soon" are gone, and brainstorming now lives inside getting-things-done. Engineering also waits for your approval before it edits anything to fix a bug.
+
+### Added
+
+- Brainstorming in getting-things-done – ask for names or ideas and get a shortlist worked through with what is known about your business
+- A proof line for every acceptance item – finished work lists each check as met, with a link to its evidence
+
+### Changed
+
+- Engineering proposes a fix and waits for your reply before it edits anything – asking for a fix sets the direction, it is not the approval
+- Reviews, test runs and proof are sized to the risk of the change, and a large review is split into batches that report one verdict
+- Skills and helper agents read your business context by need, starting from its index, rather than loading whole sections up front
+- A light task researches first and asks you only for what only you can give
+- Design questions, plans and reports use plain words, never internal reference numbers
+- Copywriting offers its angles as options with the recommended one first, and tries a cut before it adds words when it fixes a draft
+- The worker and reviewer agents use a stronger default model at high effort
+- Helper agents hand back when a task outgrows its size, report a long-running job as still going rather than waiting on it, and a review left partly unjudged stays pending rather than passing
+- The helper agents' guard against key and credential files covers more file types
+- The plugin's description now reads "Skills and specialist agents for B2B revenue teams."
+
+### Removed
+
+- The nine placeholder skills that were not yet built: prospecting, meeting debriefs, proposals, account management, content, pipeline, campaigns, landing pages and brainstorming as a separate skill – each returns only once it is built
+
+Revenue.DIY plugin system testing:
+✅ Release checks on the baseline - PASS
+
+
+---
+
+
+
+Revenue.DIY plugin system testing:
+✅ Claude Code CLI - PASS
+✅ Release checks on this repository (baseline v0.36.0) - PASS
+
+---
+
 ## [v0.35.0] – 2026-11-04 – baseline sync (v0.35.0)
 
 What changed in baseline v0.35:
